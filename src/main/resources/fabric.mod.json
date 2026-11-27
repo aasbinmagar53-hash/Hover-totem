@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hovertotem",
+  "version": "${version}",
+  "name": "Hover Totem",
+  "description": "Move a totem to your offhand by hovering over it.",
+  "authors": ["Aasbin"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hover.totem.HoverTotemClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=21"
+  }
+}
